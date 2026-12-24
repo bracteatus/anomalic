@@ -7,7 +7,11 @@ Detect anomolies in signals, or waves.
 Install an instance of Python3 with the venv module. Continue installing packages with pip.
 
 > python3 -m venv ./runtime/
+> 
 > . ./runtime/bin/activate
+>
 > pip3 install "jupyverse[jupyterlab,auth]"
-> pip3 install numpy, scipy, matplotlib
 
+Some install prompts are redundant.
+
+> pip3 install numpy, scipy, matplotlib, ipykernel, ipython
