@@ -1,0 +1,17 @@
+import itertools
+import random
+import numpy as np
+
+def generate_mono():
+    for i in itertools.count():
+        yield from np.linspace(start=i, stop=i+1, endpoint=False)
+    return
+
+def generate_bool():
+    yield from itertools.cycle([0.05, 0.1])
+
+def generate():
+    s1 = generate_mono()
+    s2 = generate_bool()
+    for xs in zip(s1, s2):
+        yield sum(xs)
