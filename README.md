@@ -15,3 +15,7 @@ Install an instance of Python3 with the venv module. Continue installing package
 Some install prompts are redundant.
 
 > pip3 install numpy, scipy, matplotlib, ipykernel, ipython
+
+## Data
+
+Run Data Dump `src/datadump.ipynb` to create the collection of signals as Python Pickle `*.pyk` files.
