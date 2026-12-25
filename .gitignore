@@ -1,5 +1,6 @@
 runtime/
 *.jupyterlab-workspace
+*.pyk
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
