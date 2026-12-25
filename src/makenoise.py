@@ -13,5 +13,5 @@ def generate_bool():
 def generate():
     s1 = generate_mono()
     s2 = generate_bool()
-    for xs in zip(s1, s2):
-        yield sum(xs)
+    for xi, xs in enumerate(zip(s1, s2), start=1):
+        yield sum(xs) / xi
